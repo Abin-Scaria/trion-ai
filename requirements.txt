@@ -1,0 +1,13 @@
+-c constraints-windows.txt
+fastapi==0.165.2
+pydantic==2.14.4
+psutil==7.2.2
+uvicorn==0.56.0
+h11==0.16.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+narwhals==2.31.0
+cloudpickle==3.1.3

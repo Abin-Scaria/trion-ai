@@ -1,0 +1,39 @@
+.vault-page {
+  background: #080b0f;
+  color: #e2e8f0;
+}
+.vault-page .panel, .vault-card {
+  background: #111820;
+  margin-block: 12px;
+}
+.vault-tabs, .vault-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.vault-tabs [aria-current] {
+  color: #ffb454;
+  border-color: #f97316;
+}
+.vault-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+.vault-card {
+  border: 1px solid #344055;
+  border-radius: 8px;
+  padding: 12px;
+  overflow-wrap: anywhere;
+}
+.vault-card header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+.vault-card header span {
+  color: #ffb454;
+}
+.vault-card p {
+  margin-block: 5px;
+}

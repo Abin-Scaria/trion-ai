@@ -1,0 +1,32 @@
+﻿.native-start {
+  --hud-orange: #f97316; --hud-amber: #ffb454; --hud-text: #e2e8f0;
+  display: grid; grid-template-columns: minmax(235px, 1fr) minmax(285px, 1.1fr);
+  min-height: 100svh; gap: clamp(20px, 5vw, 64px); align-items: center;
+  padding: clamp(20px, 4vw, 56px); background: #080b0f; color: #e2e8f0;
+}
+.native-start-core {
+  display: grid; place-items: center; align-self: start; position: sticky; top: 20px; min-width: 0; min-height: 280px;
+  border: 1px solid #2c3744; border-radius: 12px; background: #111820;
+  background-image: linear-gradient(#a7b2c00d 1px,transparent 1px),linear-gradient(90deg,#a7b2c00d 1px,transparent 1px);
+  background-size: 24px 24px;
+}
+.native-start-core .assistant-core { width: min(100%, 410px); }
+.native-still .core-orbit { animation: none; }
+.native-start h1 { font-size: clamp(2rem, 5vw, 4rem); letter-spacing: -.05em; margin: 0 0 3px; }
+.native-start-state { color: #ffb454; font: .82rem var(--metric-font); margin-bottom: 18px; }
+.native-steps { padding: 0; margin: 0; list-style: none; }
+.native-steps li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 7px 0; border-bottom: 1px solid #283340; }
+.native-steps strong { font-size: .89rem; }
+.native-steps span { color: #ffb454; font-size: .73rem; }
+.native-steps [data-state="error"] span, .native-steps [data-state="unavailable"] span { color: #fca5a5; }
+.native-steps [data-state="ok"] span { color: #86efac; }
+.native-steps small { grid-column: 1 / -1; color: #a7b2c0; }
+.native-summary { border: 1px solid #293544; border-radius: 8px; padding: 12px; margin-top: 14px; background: #111820; }
+.native-summary p { color: #a7b2c0; font-size: .8rem; margin: 4px 0; }
+.native-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.native-preferences { max-width: 520px; }
+@media (max-width: 760px) {
+  .native-start { display: block; }
+  .native-start-core { position: static; min-height: 160px; margin-bottom: 14px; }
+  .native-start-core .assistant-core { width: min(65%, 260px); }
+}

@@ -1,0 +1,68 @@
+.memory-hud .hud-heading h1 { font-size: clamp(2rem, 4vw, 3.65rem); }
+.settings-page .panel { margin-block: 14px; }
+.memory-foot, .memory-muted { font-size: .8rem; color: var(--hud-muted, var(--muted)); }
+.memory-foot { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+.memory-foot svg, .memory-panel h2 svg, .memory-empty > svg { color: var(--hud-amber); flex-shrink: 0; }
+.memory-panel, .memory-locked { padding: clamp(12px, 1.6vw, 20px); }
+.memory-locked { max-width: 560px; }
+.memory-locked > svg { color: var(--hud-amber); margin-bottom: 10px; }
+.memory-panel h2, .memory-locked h2 { display: flex; gap: 8px; align-items: center; font-weight: 650; }
+.memory-panel > header, .memory-detail-title { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.memory-panel h3 { font-weight: 650; margin-top: 15px; }
+.memory-panel > p, .memory-locked > p { margin-block: 8px; }
+.memory-locked code, .memory-detail code { color: var(--hud-amber); overflow-wrap: anywhere; }
+.memory-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(235px, 1fr); gap: 14px; align-items: start; }
+.memory-stats { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; margin-block: 0 14px; }
+.memory-stat { padding: 12px; display: grid; gap: 4px; }
+.memory-stat span { color: var(--hud-muted); font-size: .78rem; }
+.memory-stat strong { font-family: var(--metric-font); font-size: clamp(1.15rem,2.2vw,1.8rem); font-weight: 650; }
+.memory-stat small { font-size: .7rem; color: var(--hud-muted); }
+.memory-tag { white-space: nowrap; font-family: var(--metric-font); font-size: .65rem; color: var(--hud-amber); padding: 4px 6px; border: 1px solid var(--hud-line); border-radius: 4px; }
+.memory-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: fit-content; max-width: 100%;
+  color: var(--hud-text, var(--text)); border: 1px solid var(--hud-line, var(--border)); padding: 6px 9px; border-radius: 5px; font-size: .78rem; }
+.memory-button:hover:not(:disabled) { border-color: var(--brand); }
+.memory-button:disabled { opacity: .55; cursor: default; }
+.memory-primary { color: #101010; background: var(--brand); border-color: var(--brand); font-weight: 650; }
+.memory-danger, .memory-error { color: var(--red); }
+.memory-flash { color: var(--green); margin-bottom: 12px; }
+.memory-form { display: grid; gap: 8px; margin-block: 10px; }
+.memory-form label { display: grid; gap: 4px; color: var(--hud-muted, var(--muted)); font-size: .76rem; min-width: 0; }
+.memory-form :where(input:not([type="checkbox"]),select,textarea) { width: 100%; min-width: 0; background: var(--hud-bg, var(--background)); color: var(--hud-text, var(--text));
+  border: 1px solid var(--hud-line, var(--border)); border-radius: 5px; padding: 7px 8px; font-size: .81rem; }
+.memory-form textarea { resize: vertical; }
+.memory-form .memory-check { display: flex; flex-direction: row; align-items: center; }
+.memory-hud input[type="checkbox"] { accent-color: var(--brand); }
+.memory-filters { grid-template-columns: repeat(3,minmax(0,1fr)); align-items: end; }
+.memory-search { grid-column: 1/-1; }
+.memory-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.memory-empty { padding: 18px 14px; border: 1px solid var(--hud-line); border-radius: 7px; margin-top: 13px; }
+.memory-empty h3 { margin-top: 5px; }
+.memory-empty p, .memory-entry-detail p { color: var(--hud-muted, var(--muted)); font-size: .8rem; margin-block: 5px; }
+.memory-empty a, .memory-save a { color: var(--hud-amber, var(--accent)); text-decoration: underline; font-size: .8rem; }
+.memory-timeline li { display: flex; align-items: center; gap: 9px; border-bottom: 1px solid var(--hud-line); }
+.memory-record { display: grid; text-align: left; flex: 1; min-width: 0; overflow-wrap: anywhere; padding-block: 9px; }
+.memory-record span, .memory-record small { color: var(--hud-muted); font-size: .71rem; }
+.memory-record[aria-pressed="true"] strong { color: var(--hud-amber); }
+.memory-entry-detail { border-bottom: 1px solid var(--hud-line, var(--border)); padding-block: 8px; overflow-wrap: anywhere; }
+.memory-entry-detail summary, .memory-save summary { cursor: pointer; color: var(--hud-text, var(--text)); font-size: .8rem; }
+.memory-entry-detail li { margin-block: 4px; font-size: .8rem; }
+.memory-detail { margin-top: 14px; overflow-wrap: anywhere; }
+.memory-observations { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(155px,100%),1fr)); gap: 7px; margin-top: 9px; }
+.memory-observations > div { border: 1px solid var(--hud-line); padding: 7px; border-radius: 5px; }
+.memory-observations dt, .memory-observations small { color: var(--hud-muted); font-size: .72rem; }
+.memory-observations dd { font-family: var(--metric-font); }
+.memory-save { margin-block: 8px; }
+.memory-save summary { width: fit-content; color: var(--hud-amber, var(--accent)); }
+.memory-save summary > svg { display: inline; vertical-align: middle; margin-inline: 4px; }
+.memory-save form { max-width: min(100%,430px); }
+.hud-historical { margin-block: 7px; padding: 8px; border: 1px solid var(--hud-line); border-radius: 5px; }
+.hud-historical a { color: var(--hud-amber); text-decoration: underline; }
+.hud-historical li, .hud-historical p { margin-block: 5px; color: var(--hud-muted); }
+.feedback-readiness, .feedback-comparison { border: 1px solid var(--hud-line, var(--border)); border-radius: 6px; padding: 10px; margin-block: 8px; }
+.feedback-readiness p, .feedback-comparison p { margin-block: 5px; color: var(--hud-muted, var(--muted)); font-size: .78rem; }
+.feedback-comparison h4 { font-weight: 650; color: var(--hud-amber, var(--accent)); }
+.feedback-comparison th { text-align: start; }
+.feedback-comparison th, .feedback-comparison td { padding: 6px; font-size: .73rem; }
+.feedback-buttons > button { margin: 3px 5px 3px 0; }
+@media (max-width: 920px) { .memory-layout { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .memory-stats, .memory-filters { grid-template-columns: repeat(2,minmax(0,1fr)); } }

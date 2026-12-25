@@ -1,0 +1,17 @@
+.activity-center { color: #e2e8f0; background: #080b0f; min-width: 0; }
+.activity-center .panel { background: #111820; }
+.activity-filters, .activity-stats, .activity-center dl { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); }
+.activity-center label { display: grid; gap: .25rem; min-width: 0; }
+.activity-center input:not([type=checkbox]), .activity-center textarea, .activity-center select {
+  background: #080b0f; border: 1px solid #526071; border-radius: .25rem; color: #e2e8f0; padding: .5rem; min-width: 0; width: 100%;
+}
+.activity-center dt { color: #b4c1d1; }
+.activity-center dd { margin: 0; overflow-wrap: anywhere; }
+.activity-stats dd { color: #ffb454; font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.activity-center [data-severity=warning] { color: #ffb454; }
+.activity-center [data-severity=error] { color: #fda4af; }
+.activity-center [data-status=completed] { color: #86efac; }
+.activity-days { list-style: none; padding: 0; }
+.activity-days li { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-bottom: .25rem; }
+.activity-days meter { width: min(10rem, 100%); accent-color: #f97316; }
+.activity-center table { min-width: 40rem; }
